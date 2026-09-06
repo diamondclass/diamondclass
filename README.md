@@ -40,6 +40,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 <div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diamondclass&theme=github_dark" height="170"/>
+  &nbsp;
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diamondclass&theme=github_dark" height="170"/>
 </div>
 
